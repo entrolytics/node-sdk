@@ -5,7 +5,6 @@ dist/
 .env
 .env.local
 .env.*.local
-coverage/
 .idea/
 *.iml
 yarn.lock
